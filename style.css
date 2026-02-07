@@ -1053,4 +1053,16 @@ body::after {
         bottom: 20px;
         right: 20px;
     }
+
+    .mute-button {
+    position: fixed;
+    top: 20px;
+    right: 20px;
+    background: var(--bg-control);
+    border: 1px solid var(--accent-cyan);
+    color: var(--accent-cyan);
+    padding: 10px;
+    cursor: pointer;
+    z-index: 1000;
+}
 }
